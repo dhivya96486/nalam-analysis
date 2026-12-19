@@ -1,0 +1,33 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Amlodipine 5mg strip,Prescription,41,27.17
+P002,Atorvastatin 10mg strip,Prescription,88,64.12
+P003,Azithromycin 500mg strip,Prescription ,123,85.36
+P004,Levothyroxine 50mcg bottle,Prescription ,166,108.90
+P005,Losartan 50mg strip,Prescription,88,51.22
+P006,Metformin 500mg strip,Prescription,49,31.57
+P007,Pantoprazole 40mg strip,Prescription,157,118.65
+P008,Telmisartan 40mg strip,Prescription,126,80.46
+P009,Antacid gel 200ml,OTC,134,101.54
+P010,Cetirizine 10mg strip,OTC,26,18.32
+P011,Cough syrup 100ml,OTC,133,102.35
+P012,ORS sachets pack of 10,OTC,108,68.28
+P013,Pain relief balm 50g,  OTC  ,124,82.95
+P014,Paracetamol 650mg strip,OTC,35,26.48
+P015,Face wash 100ml,Personal Care,170,129.60
+P016,Hand wash refill,Personal Care,137,82.06
+P017,Herbal shampoo 340ml,Personal Care,251,200.33
+P018,Moisturising lotion,Personal Care,181,126.10
+P019,Sunscreen SPF50,Personal Care,321,191.09
+P020,Toothpaste 150g,Personal Care,101,66.77
+P021,Baby diapers M pack of 42,Baby Care,802,509.11
+P022,Infant formula 400g,Baby Care,490,313.74
+P023,Calcium + D3 tablets 30s,Nutrition,202,140.94
+P024,Diabetic biscuits,Nutrition,136,87.94
+P025,Glucose powder 500g,Nutrition ,163,104.39
+P026,Multivitamin tablets 30s,Nutrition,343,222.92
+P027,Omega-3 capsules 60s,Nutrition,532,408.90
+P028,Protein powder 500g,Nutrition,897,578.45
+P029,BP monitor,devices,2107,1724.70
+P030,Digital thermometer,Devices,246,167.54
+P031,Glucometer strips 50s,Devices,933,689.09
+P032,Pulse oximeter,Devices,1153,725.64
