@@ -1,0 +1,14 @@
+# databases are rebuilt by scripts/load_db.py
+*.db
+
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Excel and Power BI lock files
+~$*
+*.pbix.bak
+
+# secrets, if you ever add any
+.env
