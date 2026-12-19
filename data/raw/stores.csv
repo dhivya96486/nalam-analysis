@@ -1,0 +1,15 @@
+store_id,store_name,city,region,opened_on,floor_sqft
+S01,Nalam Anna Nagar,Chennai,Chennai,2014-01-22,2275
+S02,Nalam Porur,Chennai,Chennai,2015-02-03,1945
+S03,Nalam T. Nagar,Chennai,Chennai,2019-05-06,925
+S04,Nalam Velachery  ,Chennai,Chennai,2019-12-18,2285
+S05,Nalam RS Puram,Coimbatore,West,2022-03-06,2135
+S06,Nalam Kumaran Road,Tiruppur,West,2014-06-24,1995
+S07,Nalam Peelamedu,Coimbatore,West,2019-07-07,1725
+S08,Nalam Fairlands,Salem,West,2019-10-12,2075
+S09,Nalam Palayamkottai,Tirunelveli,South,2022-04-26,675
+S10, Nalam Millerpuram ,Thoothukudi,South,2021-08-12,1005
+S11,Nalam Vadasery,Nagercoil ,South,2019-12-11,2065
+S12,Nalam Thillai Nagar,Tiruchirappalli ,Central,2014-05-03,1815
+S13, Nalam Medical College Road ,Thanjavur,Central,2021-09-11,2025
+S14,Nalam Srirangam,Tiruchirappalli,Central,2022-09-23,635
